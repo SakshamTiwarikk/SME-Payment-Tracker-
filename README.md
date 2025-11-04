@@ -64,3 +64,6 @@ project-root/
 Create two `.env` files:
 
 ### 📁 `backend/.env`
+
+
+Deployed LINK : https://sme-payment-tracker-git-main-sakshamtiwarikks-projects.vercel.app/
